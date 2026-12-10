@@ -23,6 +23,6 @@ NV5 · ngay-24/slide-trinh-bay.md
   ✓ Slide 2: khớp file Excel ở 9/9 dòng
 
 AI log · ngay-24/AI_SUPPORT_LOG.md
-  ✓ AI log có 2 dòng đủ 4 cột
+  ✓ AI log có 3 dòng đủ 4 cột
 
 Sẵn sàng nộp (0 cảnh báo ! cần đọc lại). Commit, push, rồi nộp link repo trên LMS.
