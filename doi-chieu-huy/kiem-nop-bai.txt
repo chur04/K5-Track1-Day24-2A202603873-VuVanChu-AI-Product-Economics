@@ -1,0 +1,28 @@
+Kiểm bài Lab 24 · chỉ kiểm hình thức
+
+README · mục 1
+  ✓ README mục 1 đã điền đủ 5 dòng
+
+File Excel · ngay-24/CS9_Workshop.xlsx
+  ✓ Không ô công thức nào bị gõ đè
+  ✓ Sheet 0_Đầu vào: 6 dòng Có/Chưa, 0 đầu vào có sẵn
+  ✓ Phần A · ba báo cáo: mọi ô tự kiểm báo Đạt
+  ✓ Phần A: đã trả lời câu 1–3
+  ✓ NV1 · sheet 1 dòng 5–18: đủ giá trị và nguồn / lý do
+  ✓ NV2 · sheet 2 dòng 5–12: đủ giá trị và nguồn / lý do
+  ✓ NV2 · tỷ trọng và giá sàn: mọi ô tự kiểm báo Đạt
+  ✓ NV3 · sheet 3 cơ sở dòng 7–13: đủ giá trị và nguồn / lý do
+  ✓ NV3 · kịch bản xấu đủ sốc: mọi ô tự kiểm báo Đạt
+
+NV4 · Ghi chú quyết định (sheet 7)
+  ✓ Đủ 5 câu, khoảng 258 chữ
+  ✓ Câu 4 có đủ 4 từ khoá theo thứ tự (script không chấm nội dung từng phần)
+
+NV5 · ngay-24/slide-trinh-bay.md
+  ✓ Slide 1: câu đầu có quyết định (Thử nghiệm nhỏ) và giá
+  ✓ Slide 2: khớp file Excel ở 9/9 dòng
+
+AI log · ngay-24/AI_SUPPORT_LOG.md
+  ✓ AI log có 2 dòng đủ 4 cột
+
+Sẵn sàng nộp (0 cảnh báo ! cần đọc lại). Commit, push, rồi nộp link repo trên LMS.

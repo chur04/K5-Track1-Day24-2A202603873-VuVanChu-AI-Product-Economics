@@ -1,0 +1,80 @@
+Tóm tắt số · CS9_Workshop.xlsx
+
+NHIỆM VỤ 1 · Chi phí mỗi việc (sheet 1)
+  Một việc: [đã lược câu chữ trong bài cá nhân]
+  Gọi AI / việc (B21)                                       254 đ
+  Người kiểm tra / việc (B22)                               250 đ
+  Hạ tầng + đánh giá + khác / việc (B23)                    200 đ
+  TỔNG chi phí mỗi việc (B24)                               704 đ
+  Phần chìm so với tiền gọi AI (B25)                       176,9%
+  Giá sàn mỗi việc = 3 × chi phí (B26)                    2.113 đ
+  Giá bình quân tối thiểu cho biên 60% (B27)              1.761 đ
+
+NHIỆM VỤ 2 · Định giá (sheet 2)
+                                                  Doanh thu/khách    Chi phí AI/khách            Biên gộp
+  Khách thường                                          1.990.000             563.498               71,7%
+  Khách dùng nhiều                                      8.590.000           2.817.490               67,2%
+  Bình quân                                             3.970.000           1.239.695               68,8%
+  Tổng tỷ trọng (B18)                                         Đạt
+  Giá vượt hạn mức so với giá sàn (B19): Đạt
+  Doanh thu từ khách dùng nhiều (B21)                       64,9%
+                                                     So với lương   Tiền AI/doanh thu
+  Khách thường                                              24,9%               28,3%
+  Khách dùng nhiều, kết hợp                                107,4%               32,8%
+  Dùng nhiều, nếu không giới hạn                            24,9%              141,6%
+  Biên gộp sau chia đối tác (B32)                      68,8% · Ổn
+
+NHIỆM VỤ 3 · Chỉ số mỗi khách (sheet 4)
+                                                         Lạc quan               Cơ sở                 Xấu
+  Doanh thu bình quân / khách / tháng                   4.367.000           3.970.000           3.176.000
+  Lợi nhuận gộp / khách / tháng                         3.251.274           2.730.305           1.688.365
+  Biên lợi nhuận gộp                                        74,5%               68,8%               53,2%
+  Số tháng khách ở lại                                       55,6                33,3                20,8
+  LTV (trên lợi nhuận gộp)                            180.626.340          91.010.153          35.174.281
+  CAC                                                   7.200.000           9.000.000          13.500.000
+  LTV ÷ CAC                                                  25,1                10,1                 2,6
+  Hoàn vốn CAC (tháng)                                        2,2                 3,3                 8,0
+  Đánh giá                                                   Khỏe                Khỏe       Cần cải thiện
+
+NHIỆM VỤ 3 · Dòng tiền 24 tháng (sheet 5)
+                                                         Lạc quan               Cơ sở                 Xấu
+  NPV 24 tháng (dòng 44)                           10.833,9 triệu         935,5 triệu      -5.001,5 triệu
+  IRR quy năm (dòng 45)                                    385,8%               47,2%     Không tính được
+  Tiền mặt thấp nhất (dòng 46)                        761,0 triệu         173,3 triệu      -3.088,7 triệu
+  Tháng hết tiền (dòng 47)                         Không hết tiền      Không hết tiền                   7
+  Hoàn vốn dự án (dòng 48)                                     13                  21       Chưa hoàn vốn
+  Khách đang dùng tháng 24 (dòng 49)                          906                 412                 115
+
+  Bảng độ nhạy, mức làm xấu 20,0% (dòng 57–64, NPV triệu đồng)
+                                                              NPV     Chênh với cơ sở      Tháng hết tiền
+  Không đổi (cơ sở)                                         935,5                   —      Không hết tiền
+  Doanh thu bình quân giảm                               -1.965,1            -2.900,6                   8
+  Chi phí AI tăng                                            29,7              -905,7                  10
+  Tỷ lệ rời bỏ tăng                                         586,9              -348,6      Không hết tiền
+  Chi phí có một khách tăng                                 132,7              -802,7                   9
+  Khách mới tháng đầu giảm                                 -256,6            -1.192,1      Không hết tiền
+  Tăng trưởng khách mới giảm                                539,9              -395,6      Không hết tiền
+  Chi phí cố định tăng                                      110,5              -825,0                   7
+  BIẾN NGUY HIỂM NHẤT (B66): Doanh thu bình quân giảm
+  Khách dùng nhiều bỏ đi (dòng 68)                       -3.827,4            -4.762,9                   7
+
+  Mức cảnh báo tự tính (dòng 72–77, kịch bản cơ sở)
+                                                         Hiện tại         Mức hoà vốn            Còn cách
+  Doanh thu bình quân / khách / tháng (VND)             3.970.000           3.713.926               -6,5%
+  Biên lợi nhuận gộp                                        68,8%               62,3%               -6,5%
+  Chi phí có một khách tối đa (VND)                     9.000.000          11.097.587               23,3%
+  Khách mới tháng đầu tối thiểu                              12,0                10,1              -15,7%
+  Chi phí cố định tối đa / tháng (VND)                200.000.000         245.357.465               22,7%
+  Tỷ lệ chia doanh thu cho đối tác tối đa                    0,0%                6,5%                6,5%
+
+NHIỆM VỤ 4 · Tự kiểm tra (sheet 7, dòng 5–12)
+  Phần chìm ≥ 30% chi phí gọi AI                                         176,9%  → Đạt
+  Biên lợi nhuận gộp bình quân ≥ 60% (gói kết hợp)                        68,8%  → Đạt
+  LTV ÷ CAC > 3 (cơ sở)                                                    10,1  → Đạt
+  Hoàn vốn chi phí có khách < 12 tháng (cơ sở)                              3,3  → Đạt
+  Kịch bản xấu: rời bỏ và chi phí có khách đủ sốc (≥ 1                       Có  → Đạt
+  Kịch bản xấu: tháng hết tiền                                                7  → Cần kế hoạch cắt giảm
+  Giá trị hiện tại ròng 24 tháng (cơ sở)                            935,5 triệu  → Đạt
+  Biến nguy hiểm nhất (bảng độ nhạy, trang 5)          Doanh thu bình quân giảm  → Ghi vào câu 3
+
+Kiểm hình thức trước khi nộp: py scripts/kiem_nop_bai.py
